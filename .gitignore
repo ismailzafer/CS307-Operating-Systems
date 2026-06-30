@@ -1,0 +1,14 @@
+# compiled objects / executables
+*.o
+*.obj
+*.out
+*.exe
+a.out
+
+# core dumps
+core
+core.*
+
+# OS files
+.DS_Store
+Thumbs.db
